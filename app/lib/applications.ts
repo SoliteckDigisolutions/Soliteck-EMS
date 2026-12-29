@@ -4,46 +4,37 @@ export interface Application {
   name: string;
   description: string;
   url: string;
-  category: string;
+  category?: string;
   icon: string;
   status: "active" | "inactive";
 }
 
 export const applications: Application[] = [
   {
-    id: "soul",
-    name: "SOUL Fintech",
-    description: "Financial services and transactions",
-    url: "https://soul.soliteck.com",
-    category: "Fintech",
+    id: "SOLITECK-EMS_IT",
+    name: "SOLITECK-EMS_IT",
+    description: "Employee Management System for IT Team",
+    url: "https://soliteck-ems-liart.vercel.app/",
+    category: "Management",
     icon: "wallet",
     status: "active",
   },
   {
-    id: "sui",
-    name: "Soliteck UI",
-    description: "Component library and design system",
-    url: "https://ui.soliteck.com",
+    id: "SOLITECK-LMS_IT",
+    name: "SOLITECK-LMS_IT",
+    description: "Learning Management System for IT Team",
+    url: "https://solitecklms.vercel.app/",
     category: "Development",
     icon: "component",
     status: "active",
   },
   {
-    id: "ems",
-    name: "Employee Management",
-    description: "Employee reports and performance",
+    id: "SOLITECK-EMS_OPT",
+    name: "SOLITECK-EMS_OPT",
+    description: "Employee Management System for Operations Team",
     url: "https://ems.soliteck.com",
     category: "Management",
     icon: "users",
-    status: "active",
-  },
-  {
-    id: "ai",
-    name: "SOUL AI",
-    description: "AI tools and integrations",
-    url: "https://ai.soliteck.com",
-    category: "AI",
-    icon: "brain-circuit",
     status: "active",
   },
 ];
